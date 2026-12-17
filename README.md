@@ -1,6 +1,6 @@
 # Nikhil Kumar
 
-Final-year B.Tech student in AI & ML at BIT Mesra, graduating in 2027. I focus on agentic AI, RAG, and LLM systems and am open to AI/ML and SDE roles.
+Final-year B.Tech student in AI & ML at BIT Mesra, graduating in 2027. I focus on agentic AI, LLM systems, RAG and speech LLMs, and am open to AI/ML and SDE roles.
 
 [LinkedIn](https://www.linkedin.com/in/nikhil-kumar-ai/) · [LeetCode](https://leetcode.com/u/btech1019223/)
 
@@ -8,6 +8,7 @@ Previously ML & Software Engineer Intern at AgriPulse (Nov 2025 – Mar 2026): F
 
 ## Featured projects
 
+- [Indic Ultravox](https://github.com/Nikhil22-03/indic-ultravox) — Speech LLM for nine Indian languages. I trained an 80M-parameter bridge that connects a frozen IndicConformer speech encoder to the frozen Krutrim-1-instruct 7B LLM, using the LLM as its own teacher (knowledge distillation). Spoken questions get acceptable answers 93% of the time (LLM-judged; the text model scores 94%), and Hindi transcription WER is 7%. Weights on [Hugging Face](https://huggingface.co/Nikhil-kumar22/indic-ultravox-bridge).
 - [Agentic C++ Solver](https://github.com/Nikhil22-03/agentic-cpp-solver) — LangGraph pipeline that generates C++17 solutions, runs them in Docker, and evaluates them on held-out tests after a repair loop.
 - [Enterprise RAG Engine](https://github.com/Nikhil22-03/Enterprise-RAG-engine) — FastAPI and LangChain app for querying ML research papers with hybrid retrieval, cross-encoder reranking, and Ragas regression checks in GitHub Actions.
 - [Cogent CLI](https://github.com/Nikhil22-03/cogent-cli) — TypeScript terminal coding agent with streamed responses and tool calls across Anthropic, Gemini, and Groq.
@@ -31,4 +32,4 @@ Previously ML & Software Engineer Intern at AgriPulse (Nov 2025 – Mar 2026): F
 
 ## Tech
 
-Python, C++, SQL, LangGraph, LangChain, FastAPI, PyTorch, Docker, ChromaDB, Ragas, GitHub Actions
+Python, C++, SQL, LangGraph, LangChain, FastAPI, PyTorch, Hugging Face Transformers, NVIDIA NeMo, Docker, ChromaDB, Ragas, GitHub Actions
